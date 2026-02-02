@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dinner Details 💌</title>
+
+  <style>
+    :root{
+      --bg1:#ffd6e7;
+      --bg2:#ffeef6;
+      --card:#ffffffcc;
+      --dark:#111827;
+    }
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      min-height:100svh;
+      display:grid;
+      place-items:center;
+      background:radial-gradient(circle at top, var(--bg2), var(--bg1));
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+      padding:16px;
+    }
+    .card{
+      width:min(760px,92vw);
+      padding:22px 18px;
+      background:var(--card);
+      backdrop-filter:blur(10px);
+      border-radius:22px;
+      box-shadow:0 18px 60px rgba(0,0,0,.15);
+    }
+    h1{
+      margin:6px 0 10px;
+      font-size:clamp(26px,4vw,40px);
+      text-align:center;
+    }
+    .sub{
+      text-align:center;
+      margin:0 0 16px;
+      opacity:.8;
+      font-weight:650;
+    }
+    .box{
+      background:#fff;
+      border-radius:16px;
+      padding:14px 14px;
+      margin:12px 0;
+      box-shadow:0 10px 24px rgba(0,0,0,.08);
+    }
+    .label{opacity:.65; font-weight:850; font-size:12px; letter-spacing:.02em;}
+    .value{font-size:16px; font-weight:750; margin-top:4px;}
+    .note{
+      font-size:16px;
+      line-height:1.45;
+      font-weight:650;
+    }
+    .btnRow{
+      display:flex;
+      gap:10px;
+      justify-content:center;
+      flex-wrap:wrap;
+      margin-top:14px;
+    }
+    a.btn{
+      display:inline-block;
+      padding:12px 14px;
+      border-radius:12px;
+      background:var(--dark);
+      color:#fff;
+      text-decoration:none;
+      font-weight:850;
+      box-shadow:0 10px 24px rgba(0,0,0,.12);
+    }
+    a.btn.light{
+      background:#ffffff;
+      color:var(--dark);
+      border:1px solid rgba(17,24,39,.12);
+    }
+    .tiny{
+      text-align:center;
+      opacity:.6;
+      font-size:12px;
+      margin-top:10px;
+      font-weight:600;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+
+    <h1>Dinner Details 💌</h1>
+    <p class="sub">I planned this for us ❤️</p>
+
+    <div class="box">
+      <div class="label">RESTAURANT</div>
+      <div class="value">Benihana — New York, NY</div>
+    </div>
+
+    <div class="box">
+      <div class="label">WHEN</div>
+      <div class="value">Sat, Feb 14 • 9:00 PM</div>
+    </div>
+
+    <div class="box">
+      <div class="label">SEATING</div>
+      <div class="value">Teppan Seating • Standard seating</div>
+    </div>
+
+    <div class="box">
+      <div class="label">PARTY</div>
+      <div class="value">2 people</div>
+    </div>
+
+    <div class="box">
+      <div class="label">DRESS CODE (RECOMMENDED)</div>
+      <div class="value">
+        Smart casual 💃🕺<br/>
+        Nice jeans or dress, cute top, clean shoes.<br/>
+        (Avoid gym shorts, flip-flops, and super sporty outfits.)
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="label">A NOTE FOR YOU</div>
+      <div class="note">
+        I just want you to feel loved, beautiful, and appreciated.
+        Thank you for being you. I can’t wait to laugh, eat good food,
+        and make a memory with you. 💘
+      </div>
+    </div>
+
+    <div class="btnRow">
+      <!-- Map button: uses a safe search query so it always works -->
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://www.google.com/maps/search/?api=1&query=Benihana%20New%20York%20NY">
+        Open in Maps 📍
+      </a>
+
+      <!-- Optional: Benihana search (website button without forcing a specific location) -->
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://www.google.com/search?q=Benihana+New+York+NY">
+        Website / Info 🌐
+      </a>
+
+      <a class="btn light" href="index.html">Back ❤️</a>
+    </div>
+
+    <div class="tiny">
+      Tip: If you want, I can tailor this page with the exact address once you tell me which Benihana location in NYC.
+    </div>
+
+  </main>
+</body>
+</html>
